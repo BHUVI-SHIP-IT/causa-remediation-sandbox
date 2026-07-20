@@ -1,5 +1,6 @@
 def get_cart(user_id):
-    # BUG: crashes when user_id is None
+    if user_id is None:
+        return {"user": None, "items": []}
     return {"user": user_id.upper(), "items": []}
 
 
